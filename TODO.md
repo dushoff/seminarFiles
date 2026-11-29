@@ -1,7 +1,4 @@
 
-Heidi Swanson Laurier (Waterloo)
-* Lovaye 2026 Oct 06 (Tue)
-
 Vanessa E.
 
 Shinichi follow-up
