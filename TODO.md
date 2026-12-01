@@ -21,10 +21,6 @@ Dr. Aaron Shafer (Peterborough), Dr. Andreas Leyland (Guelph), and Dr. Andy Turk
 
 ----------------------------------------------------------------------
 
-Next week follow-up
-
-Clipboard to Susan
-
 announce.md
 
 week.md
