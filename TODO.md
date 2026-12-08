@@ -21,8 +21,28 @@ Dr. Aaron Shafer (Peterborough), Dr. Andreas Leyland (Guelph), and Dr. Andy Turk
 
 ----------------------------------------------------------------------
 
-
 zoomMessage.md
+* clipboard
+
+Zoom record to Susan
+* zoomrecord.md
+
+Next week!! 
+* host.md
+* exiter.md
+
+reminder.md
+
+food.md ## for organizers
+
+pizza.md ## announce yes OR no
+
+logistics.md
+
+Seminar
+* snacks ready?
+* clipboard
+* zoomMessage.md
 * clipboard
 
 Next week follow-up
@@ -40,6 +60,7 @@ announce.md
 Title on schedule
 
 week.md
+
 
 
 ----------------------------------------------------------------------
