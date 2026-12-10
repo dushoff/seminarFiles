@@ -7,12 +7,13 @@ It is my pleasure to invite you to give a talk as part of our Biology Seminar Se
 
 Graduate students in the department were asked to nominate speakers whose work has been impactful and who they felt they would benefit from interacting with.
 CHECK On a very distinguished list, you were the first choice.
+CHECK and they asked me to extend an invitation to you.
 
-We are hoping you could join us next semester; our seminars are on Thursdays from 4-5pm. If interested, please let me know if [any of the available dates on our schedule work](https://docs.google.com/spreadsheets/d/1x1raDZd9MWKwkSQIDTUqKhzL7N9PVT6PFTybJYodEbM) for you. 
+We are hoping you could join us next semester; our seminars are on Thursdays from 4-5pm. If interested, please let me know if [any of the available dates on our schedule](https://docs.google.com/spreadsheets/d/1LXJmXM6Ad7YhmcmFdn8P7MFfyNAQyCVwmmWKi13APS8/) work for you. 
+
+If you are unable to travel, we would also be willing to host you for a virtual, or hybrid, seminar.
 
 CHECK I hope that you will be willing to give a seminar, either virtually or in person. Our seminars are on Thursdays from 4-5pm. Currently available dates can be seen on the schedule LINK.
-
-CHECK and they asked me to extend an invitation to you.
 
 CHECK Please let me know if you think you might be able to come in person. We have a very limited budget this year, but would definitely try to work something out if you think you can visit. 
 

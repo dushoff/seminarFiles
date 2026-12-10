@@ -9,11 +9,11 @@ Alison Hill
 
 ----------------------------------------------------------------------
 
-Dr. Joe Northrup (Peterborough) ## Pung 2026 Nov 23
-* Busy through end of year
-
 Dr. Nancy Chen (Los Angeles, USA)
-Dr. Anne Dalziel (Halifax)
+* Invited 2026 Dec 10 (Thu)
+
+Anne Dalziel (Halifax)
+* Invited 2026 Dec 10 (Thu)
 Dr. Corey Krabbenhoft (Buffalo, USA)
 Dr. Brendan Dunphy (Auckland, NZ. *IF IT CAN BE OVER ZOOM*)
 
