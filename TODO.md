@@ -1,16 +1,7 @@
 
-Vanessa E.
-
 Shinichi follow-up
 
-Nicole Mideo
-
-Alison Hill
-
 ----------------------------------------------------------------------
-
-Dr. Nancy Chen (Los Angeles, USA)
-* Invited 2026 Dec 10 (Thu)
 
 Anne Dalziel (Halifax)
 * Invited 2026 Dec 10 (Thu)
@@ -26,10 +17,6 @@ zoomMessage.md
 
 Zoom record to Susan
 * zoomrecord.md
-
-Next week!! 
-* host.md
-* exiter.md
 
 reminder.md
 
