@@ -12,8 +12,6 @@ Dr. Aaron Shafer (Peterborough), Dr. Andreas Leyland (Guelph), and Dr. Andy Turk
 
 ----------------------------------------------------------------------
 
-pizza.md ## announce yes OR no
-
 logistics.md
 
 Seminar
