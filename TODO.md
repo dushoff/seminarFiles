@@ -12,11 +12,6 @@ Dr. Aaron Shafer (Peterborough), Dr. Andreas Leyland (Guelph), and Dr. Andy Turk
 
 ----------------------------------------------------------------------
 
-logistics.md
-
-Seminar
-* snacks ready?
-* clipboard
 * zoomMessage.md
 * clipboard
 
